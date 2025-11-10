@@ -17,7 +17,7 @@ The scenario is a small inventory/order system. You'll:
 - Use GOTO to skip or jump to cleanup/error handling for specific conditions.
 
 ## Files
-- `schema.sql` — Create tables and sample constraints.
+- `classwork_schema.sql` — Create tables and sample constraints.
 - `sample_data.sql` — Insert sample rows.
 - `solution.sql` — Package and procedures implementing the solution.
 - `test_script.sql` — Script to run example flows and display output.
