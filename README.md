@@ -19,9 +19,8 @@ The scenario is a small inventory/order system. You'll:
 ## Files
 - `schema.sql` — Create tables and sample constraints.
 - `sample_data.sql` — Insert sample rows.
-- `solution_plsql.sql` — Package and procedures implementing the solution.
+- `solution.sql` — Package and procedures implementing the solution.
 - `test_script.sql` — Script to run example flows and display output.
-- `expected_output.txt` — Example output from running `test_script.sql`.
 
 ## Requirements
 - Oracle Database (12c or later recommended)
